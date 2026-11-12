@@ -1,4 +1,3 @@
-
 # Git - Instalação e Configuração
 
 ## 1. Introdução
